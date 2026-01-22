@@ -61,7 +61,6 @@
 <script type="text/javascript" language="javascript" src="/assets/js/jquery.min.js"></script>
 <link rel="stylesheet" href="/assets/qblog/fontawesome.min.css">
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
-<script src="/assets/js/readmore.js" type="text/javascript"></script>
 <!-- fancyBox 5 -->
 <link rel="stylesheet" href="/assets/js/fancybox/fancybox.min.css" media="all" onload="this.media='all'" />
 <script src="/assets/js/fancybox/fancybox.umd.min.js"></script>
@@ -585,38 +584,7 @@ document.body.addEventListener('input', POWERMODE);
   <div class="breadcrumb" style="margin-top: -5px;"><svg xmlns="http://www.w3.org/2000/svg" width="16px" height="16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-home" style="width: 10px;   width: 14px;height: 14px;vertical-align: -2px;
 "><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg><a href="/" style="padding-left: 5px;color: #7d8c8e;">首页</a>
 <span>/</span><a href="/b1/list-1.html" style="color: #7d8c8e;">荣誉证书</a><span>/</span>正文</div>
-<audio id="audioPlayer" controls preload style="max-width: 50%;opacity: .4;float: right;height: 24px;margin-top: -6px;" title="收听本文" src="https://dict.youdao.com/dictvoice?le=zh&audio=。第 28 张证书林继老师您从事乡村教育工作满二十年，为我省乡村教育发展做出积极贡献，特颁此证。证书编号系列号0024761。广东省教育厅 二0二三年八月执教23年4月13天11时36分35秒             判断是否为闰年的函数        function isLeapYearyear             return year  4  0  year  100 0  year  400  0                 计算两个日期之间时间差，并精确计算月份差的函数        function calculateTimeDifferencestartDate, en">
-  您的浏览器不支持 audio 元素。
-</audio>
 <span id="translate" style="border: 0px;cursor: pointer;float: right;color: #7d8c8e;font-size: 12px;margin-top: -5px;"></span>
-
-    <script>
-        const audioPlayer = document.getElementById('audioPlayer');
-        const audioFiles = [
-            'https://dict.youdao.com/dictvoice?le=zh&audio=。第 28 张证书林继老师您从事乡村教育工作满二十年，为我省乡村教育发展做出积极贡献，特颁此证。证书编号系列号0024761。广东省教育厅 二0二三年八月执教23年4月13天11时36分35秒             判断是否为闰年的函数        function isLeapYearyear             return year  4  0  year  100 0  year  400  0                 计算两个日期之间时间差，并精确计算月份差的函数        function calculateTimeDifferencestartDate, en','https://dict.youdao.com/dictvoice?le=zh&audio=dDate             const diffInMilliseconds  endDate  startDate             先计算完整的年份差            const years  MathfloordiffInMilliseconds  1000  60  60  24  365             扣除已计算的年份对应的毫秒数，得到剩余毫秒数用于后续计算            let remainingMilliseconds  diffInMilliseconds  1000  60  60  24  365             计算月份差，通','https://dict.youdao.com/dictvoice?le=zh&audio=过逐月递减剩余毫秒数并统计月份            let months  0            const monthsInYear  31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31            const startYear  startDategetFullYear            for let i  0 i  12 i                 const daysInMonth  i  1  isLeapYearstartYear  years 29  monthsInYeari               ','https://dict.youdao.com/dictvoice?le=zh&audio= const millisecondsInMonth  1000  60  60  24  daysInMonth                if remainingMilliseconds  millisecondsInMonth                     months                    remainingMilliseconds  millisecondsInMonth                 else                     break                                         计算天数差','https://dict.youdao.com/dictvoice?le=zh&audio=            const days  MathfloorremainingMilliseconds  1000  60  60  24            remainingMilliseconds  1000  60  60  24             计算小时差            const hours  MathfloorremainingMilliseconds  1000  60  60            remainingMilliseconds  1000  60  60             计算分钟差            const minutes','https://dict.youdao.com/dictvoice?le=zh&audio=  MathfloorremainingMilliseconds  1000  60            remainingMilliseconds  1000  60             计算秒数差            const seconds  MathfloorremainingMilliseconds  1000            return                 years,                months,                days,                hours,                minutes,   ','https://dict.youdao.com/dictvoice?le=zh&audio=             seconds                            function updateClockelementId, startDateStr             const startDate  new DatestartDateStr            startDatesetTimestartDategetTime  8  60  60  1000  转换为北京时间            function updateTimeDisplay2                 const endDate  new Date          ','https://dict.youdao.com/dictvoice?le=zh&audio=      endDatesetTimeendDategetTime  8  60  60  1000  转换为北京时间                const  years, months, days, hours, minutes, seconds   calculateTimeDifferencestartDate, endDate                documentgetElementByIdelementIdinnerHTML  years年months月days天hours时minutes分seconds秒                         每隔1秒更新','https://dict.youdao.com/dictvoice?le=zh&audio=一次时间差显示            setIntervalupdateTimeDisplay2, 1000                updateClocktxClock, 20010901T000000    ',        ];
-        let currentTrack = 0;
-
-        // 点击播放按钮时开始播放
-        function playAudio() {
-            if (currentTrack < audioFiles.length) {
-                audioPlayer.src = audioFiles[currentTrack];
-                audioPlayer.play();
-            } else {
-                audioPlayer.pause();
-            }
-        }
-
-        // 绑定播放按钮的点击事件
-        audioPlayer.addEventListener('click', playAudio);
-
-        // 监听播放结束事件
-        audioPlayer.addEventListener('ended', () => {
-            currentTrack++;
-            if (currentTrack < audioFiles.length) {
-                playAudio(); // 自动播放下一首
-            }
-        });
-    </script>
 
 <style type="text/css">
 	span#translate select {
@@ -713,11 +681,7 @@ document.body.addEventListener('input', POWERMODE);
     </script>
 
 <a href="/assets/file/2024/11/20241105.webp" data-fancybox="gallery" data-caption="" style=""><img src="/assets/file/2024/11/20241105.webp"></a></div>
-<div class="readall_box">
-          <div class="read_more_mask"></div>
-          <a class="read_more_btn" target="_self">阅读全文 <i class="fa fa-angle-down" aria-hidden="true" style="font-size: 18px; color: #ca0c16;vertical-align:middle;"></i></a>
-      </div>
-<p class="time clb">荣誉证书 2024-11-05 08:11:56 通过 网页 <i class="iconfont icon-view"></i> 浏览(1637) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
+<p class="time clb">荣誉证书 2024-11-05 08:11:56 通过 网页 <i class="iconfont icon-view"></i> 浏览(1796) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
 <p class="navPost">  
 	<a href="JavaScript:history.back();">返回</a>&nbsp; <a href="JavaScript:DotRoll('#formpl')">我要评论</a></p></div></div>  
 <!-- 上一篇 下一篇开始 -->
