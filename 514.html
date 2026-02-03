@@ -583,13 +583,16 @@ document.body.addEventListener('input', POWERMODE);
   <div id="content" style="position: relative;">
     <!-- <head>中添加听读功能样式 -->
 <style>
-  /* 句子高亮样式 */
-.sentence.current {
-  background-color: #fffacd; /* 淡黄色高亮 */
-  border-radius: 3px;
-}
 .sentence {
   cursor: pointer;
+  /* 默认 inline，不破坏排版 */
+}
+.sentence:hover {
+  background-color: #f0f0f0;
+}
+.sentence.current {
+  background-color: #ffeb3b; /* 黄色高亮 */
+  border-radius: 2px;
 }
 </style>
 <!-- 听读控制面板（插入到printview容器前） -->
@@ -635,7 +638,7 @@ document.body.addEventListener('input', POWERMODE);
 <div class="text">
 第 18 张证书：林继同志2014~2015学年度六年级毕业调研考试数学获得全镇第三名。资金 100（镇） + 200（校） 元 + 一张“教书育人先进教师”奖状。（林继同志在二0一四——二0一五学年度六年级教学工作中，成绩显著，被评为教书育人先进教师。特发此证，以资鼓励。杨家镇中心小学，二0一五年十二月十九日）
 <center><a href="/assets3/file/2020/02/b_124849_1373208386.jpg" data-fancybox="gallery" data-caption=""><img src="/assets3/file/2020/02/b_124849_1373208386.jpg" style="max-width:100%;"></a></center></div>
-</div><p class="time clb">荣誉证书 2019-04-05 12:02:09 通过 网页 <i class="iconfont icon-view"></i> 浏览(4620) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
+</div><p class="time clb">荣誉证书 2019-04-05 12:02:09 通过 网页 <i class="iconfont icon-view"></i> 浏览(4622) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
 <p class="navPost">  
 	<a href="JavaScript:history.back();">返回</a>&nbsp; <a href="JavaScript:DotRoll('#formpl')">我要评论</a></p></div>  
 <!-- 上一篇 下一篇开始 -->

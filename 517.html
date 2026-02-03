@@ -583,13 +583,16 @@ document.body.addEventListener('input', POWERMODE);
   <div id="content" style="position: relative;">
     <!-- <head>中添加听读功能样式 -->
 <style>
-  /* 句子高亮样式 */
-.sentence.current {
-  background-color: #fffacd; /* 淡黄色高亮 */
-  border-radius: 3px;
-}
 .sentence {
   cursor: pointer;
+  /* 默认 inline，不破坏排版 */
+}
+.sentence:hover {
+  background-color: #f0f0f0;
+}
+.sentence.current {
+  background-color: #ffeb3b; /* 黄色高亮 */
+  border-radius: 2px;
 }
 </style>
 <!-- 听读控制面板（插入到printview容器前） -->
@@ -635,7 +638,7 @@ document.body.addEventListener('input', POWERMODE);
 <div class="text">
 第 21 张证书：林继老师在2017——2018学年雷州市学科优秀教学论文评选活动中，所撰写的《浅谈小学数学教学中的“激趣”》荣获小学组三等奖。特发此证，以资鼓励。雷州市教育局，二0一八年九月十日（证书编号：2018LZSXXJXLW00128）
 <center><a href="/assets3/file/2020/02/b_130232_237626732.jpg" data-fancybox="gallery" data-caption=""><img src="/assets3/file/2020/02/b_130232_237626732.jpg" style="max-width:100%;"></a></center></div>
-</div><p class="time clb">荣誉证书 2019-04-05 12:04:49 通过 网页 <i class="iconfont icon-view"></i> 浏览(4736) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
+</div><p class="time clb">荣誉证书 2019-04-05 12:04:49 通过 网页 <i class="iconfont icon-view"></i> 浏览(4737) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
 <p class="navPost">  
 	<a href="JavaScript:history.back();">返回</a>&nbsp; <a href="JavaScript:DotRoll('#formpl')">我要评论</a></p></div>  
 <!-- 上一篇 下一篇开始 -->
